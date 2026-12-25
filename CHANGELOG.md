@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.3.0](https://github.com/PhyberApex/mamori/compare/v1.2.0...v1.3.0) (2026-12-25)
+
+
+### Features
+
+* **site:** add marketing landing page ([#181](https://github.com/PhyberApex/mamori/issues/181)) ([5f13dc6](https://github.com/PhyberApex/mamori/commit/5f13dc67017f4fcc1dad592105a40e44be507cd9))
+
+
+### Bug Fixes
+
+* **ci:** pin golangci-lint and unbreak gosec G402 on main ([#188](https://github.com/PhyberApex/mamori/issues/188)) ([3cd2233](https://github.com/PhyberApex/mamori/commit/3cd2233c7cb26ed9d67231fb7aa557693e28e7d3))
+* **deps:** update module golang.org/x/net to v0.63.0 ([#180](https://github.com/PhyberApex/mamori/issues/180)) ([e5cd531](https://github.com/PhyberApex/mamori/commit/e5cd531bfab376bf7f5cf1402cbbae9701cab5d4))
+* **deps:** update module golang.org/x/net to v0.64.0 ([#184](https://github.com/PhyberApex/mamori/issues/184)) ([bb1a944](https://github.com/PhyberApex/mamori/commit/bb1a944f12e98d34931229fe8c83e98bea559632))
+* **deps:** update module golang.org/x/net to v0.65.0 ([#185](https://github.com/PhyberApex/mamori/issues/185)) ([06a3c21](https://github.com/PhyberApex/mamori/commit/06a3c2162f22419439d52c448b2ef3f9451d6a6e))
+* **site:** style reference pages with the landing page shell ([#183](https://github.com/PhyberApex/mamori/issues/183)) ([dd191f4](https://github.com/PhyberApex/mamori/commit/dd191f4334c40cf3bff41399fc2608090d366292))
+
 ## [1.2.0](https://github.com/PhyberApex/mamori/compare/v1.1.0...v1.2.0) (2026-11-11)
 
 
