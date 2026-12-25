@@ -136,9 +136,7 @@ func TestScanTLSVersionProbe(t *testing.T) {
 	})
 
 	t.Run("server accepting only TLS 1.1 names only it", func(t *testing.T) {
-		srv := newTLSServerWithVersions(t, tls.VersionTLS11, tls.VersionTLS11)
-		//nolint:gosec // G402: test server deliberately speaks legacy TLS to exercise the probe
-		srv.TLS.MaxVersion = tls.VersionTLS12
+		srv := newTLSServerWithVersions(t, tls.VersionTLS11, tls.VersionTLS12)
 		findings := scanner.Scan(t.Context(), srv.Client(), nil, nil, nil, nil, []string{srv.URL}, 1, nil, probe)
 		f := find(findings)
 		if f == nil || f.Status != scanner.StatusInsecure || !strings.Contains(f.Message, "TLS 1.1") || strings.Contains(f.Message, "TLS 1.0") {
