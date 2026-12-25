@@ -411,6 +411,10 @@ the image the action runs has no shell, so a configured hook fails with exit
 code `3` (see Hooks above). Run the `mamori` binary directly in a workflow
 step if you need hooks.
 
+## Author
+
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
